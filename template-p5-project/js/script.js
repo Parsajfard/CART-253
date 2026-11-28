@@ -59,13 +59,13 @@ function draw() {
     noFill(); 
     strokeWeight(2); 
     stroke(flashOn ? color(255, 179, 71): color(120));
-    circle((lightX-15),(lightY-15), 30); 
+    circle(lightX,lightY, 30); 
 
     text(round(brightness),20,30);
 
 }
 
-function mousePressed() { 
+function keyPressed() { 
     if (vid.elt.paused) vid.elt.play(); 
     else vid.elt.pause(); 
 }
@@ -74,7 +74,7 @@ function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
 }
 
-function keyPressed() {
-    console.log(mouseX, mouseY); 
+function mousePressed() {
+    lightX = mouseX; 
+    lihgtY = mouseY; 
 }
-
