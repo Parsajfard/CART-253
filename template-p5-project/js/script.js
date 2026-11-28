@@ -8,25 +8,26 @@
 "use strict";
 
 let video;
-let video2; 
+let videoTwo; 
 
 /**
  * Setup creates canvas
 */
 function setup() {
-    createCanvas(640, 360);
-    video = createVideo(['/assets/images/IMG_3576.mp4'])
-    video.size(width,height); 
+    createCanvas(windowWidth, windowHeight);
 
-    video.showControls();
+    //creates the file uploaded to the sketch
+    video = createVideo(['/assets/images/IMG_3576.mp4']);
+    vid.hide(); 
+
+    //mute video
+    vid.elt.muted = true 
+    vid.elt.loop = true; 
 }
 /**
  * 
 */
 function draw() {
-    image(video, 0, 0);
-    
-
-
-
+    image(video, width, height);
 }
+
