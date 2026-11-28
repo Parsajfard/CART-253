@@ -36,7 +36,7 @@ function draw() {
 
     //fits video in canvas
     const ratio = vid.elt.videoWidth / vid.elt.videoHeight || 16/9;
-    let w = width
+    let w = width * scale; 
     let h = w/ratio; 
     if (h > height * scale) {
         h = height * scale; 
@@ -51,6 +51,13 @@ function draw() {
     let brightness = (red(c) + green(c) + blue(c)) /3; 
 
     flashOn = brightness > threshold; 
+
+    //marker
+    noFill(); 
+    strokeWeight(2); 
+    stroke(flashOn ? color(255, 179, 71): color(120));
+    circle(mouseX, mouseY, 30); 
+
 }
 
 function mousePressed() { 
