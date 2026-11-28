@@ -8,9 +8,8 @@
 "use strict";
 
 let vid;
-
-
-
+let flashOn = false; 
+const threshold = 150; 
 
 /**
  * Setup creates canvas
