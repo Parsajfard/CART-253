@@ -8,7 +8,9 @@
 "use strict";
 
 let video;
-let videoTwo; 
+
+
+
 
 /**
  * Setup creates canvas
@@ -23,12 +25,27 @@ function setup() {
     //mute video
     vid.elt.muted = true 
     vid.elt.loop = true; 
+    vid.elt.setAttribute('playsinline','');
 }
 /**
  * 
 */
 function draw() {
-    image(video, width, height);
+    background(0); 
+
+    //fits video in canvas
+    const ratio = video.elt.videoWidth / video.elt.videoHeight || 16/9;
+    let w = width
+    let h = w/ratio; 
+    if (h > height) {
+        h = height; 
+        w = h * ratio; 
+    }
+
+
+
+
+    image(video, (width - w)/2, (height - h) / 2, w, h);
 }
 
 function mousePressed() { 
