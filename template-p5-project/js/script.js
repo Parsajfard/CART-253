@@ -11,7 +11,7 @@ let vid;
 let flashOn = false; 
 const threshold = 150; 
 
-let lightX = 640; 
+let lightX = 330; 
 let lightY = 400; 
 
 /**
@@ -59,7 +59,9 @@ function draw() {
     noFill(); 
     strokeWeight(2); 
     stroke(flashOn ? color(255, 179, 71): color(120));
-    circle(lightX-15,lightY-15, 30); I 
+    circle((lightX-15),(lightY-15), 30); 
+
+    text(round(brightness),20,30);
 
 }
 
