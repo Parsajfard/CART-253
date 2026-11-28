@@ -31,3 +31,7 @@ function draw() {
     image(video, width, height);
 }
 
+function mousePressed() { 
+    if (vid.elt.paused) vid.elt.play(); 
+    else vid.elt.pause(); 
+}
