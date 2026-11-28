@@ -43,8 +43,14 @@ function draw() {
         w = h * ratio; 
     }
 
-
     image(vid, (width - w)/2, (height - h) / 2, w, h);
+
+    //read pixel under mouse
+
+    let c = get(mouseX, mouseY); 
+    let brightness = (red(c) + green(c) + blue(c)) /3; 
+
+    flashOn = brightness > threshold; 
 }
 
 function mousePressed() { 
