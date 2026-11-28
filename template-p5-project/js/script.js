@@ -31,14 +31,16 @@ function setup() {
  * 
 */
 function draw() {
-    background(0); 
+    background(15); 
+
+    const scale = 0.6;
 
     //fits video in canvas
     const ratio = vid.elt.videoWidth / vid.elt.videoHeight || 16/9;
     let w = width
     let h = w/ratio; 
-    if (h > height) {
-        h = height; 
+    if (h > height * scale) {
+        h = height * scale; 
         w = h * ratio; 
     }
 
