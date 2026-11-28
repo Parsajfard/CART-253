@@ -44,8 +44,6 @@ function draw() {
 
 
     image(vid, (width - w)/2, (height - h) / 2, w, h);
-
-    windowResized(); 
 }
 
 function mousePressed() { 
@@ -54,6 +52,6 @@ function mousePressed() {
 }
 
 function windowResized() {
-    resizeCanvas(windowWifth, windowHeight);
+    resizeCanvas(windowWidth, windowHeight);
 }
 
