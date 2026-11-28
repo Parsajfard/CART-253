@@ -11,6 +11,9 @@ let vid;
 let flashOn = false; 
 const threshold = 150; 
 
+let lightX = 640; 
+let lightY = 400; 
+
 /**
  * Setup creates canvas
 */
@@ -47,7 +50,7 @@ function draw() {
 
     //read pixel under mouse
 
-    let c = get(mouseX, mouseY); 
+    let c = get(lightX, lightY); 
     let brightness = (red(c) + green(c) + blue(c)) /3; 
 
     flashOn = brightness > threshold; 
@@ -56,7 +59,7 @@ function draw() {
     noFill(); 
     strokeWeight(2); 
     stroke(flashOn ? color(255, 179, 71): color(120));
-    circle(mouseX, mouseY, 30); 
+    circle(lightX-15,lightY-15, 30); I 
 
 }
 
@@ -67,5 +70,9 @@ function mousePressed() {
 
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
+}
+
+function keyPressed() {
+    console.log(mouseX, mouseY); 
 }
 
