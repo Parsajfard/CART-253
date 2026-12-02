@@ -85,6 +85,10 @@ function draw() {
         let c = area.get(0, 0);
         let brightness = (c[0] + c[1] + c[2]) / 3;
         light.flashOn = brightness > threshold; 
+        if (light.flashOn && !light.wasOn) {
+            circles.push({x:0, y:height-40});
+        }
+        light.wasOn = light.flasOn; 
     }
 
     for (let light of lights) {
