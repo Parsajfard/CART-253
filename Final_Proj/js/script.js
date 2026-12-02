@@ -43,7 +43,7 @@ function setup() {
 
 
     //creates the file uploaded to the sketch
-    vid = createVideo(['/assets/images/IMG_3576.mp4']);
+    vid = createVideo('CART-253/Final_Proj/assets/images/IMG_3576.mp4');
     vid.hide(); 
 
     //mute video
@@ -113,4 +113,4 @@ function mousePressed() {
     lights[next].y = mouseY; 
     console.log("light"+ (next+1) + ":" + mouseX + "," + mouseY); 
     next = (next+1) % 12;
-}x
+}
