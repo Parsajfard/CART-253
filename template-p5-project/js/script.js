@@ -18,6 +18,9 @@ const size = 50;
 let lights = [];
 let next = 0; 
 
+//music notes 
+const notes = [220, 261.63, 293.66, 329.63, 392, 440, 523.35, 587.33, 659.25, 783.99, 880, 1046.5]
+
 /**
  * Setup creates canvas
 */
