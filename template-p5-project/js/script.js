@@ -36,6 +36,8 @@ function setup() {
             osc: new p5.Oscillator('sine')
         });
         lights[i].osc.freq(lights[i].note);
+        lights[i].osc.amp(0); 
+        lights[i].osc.start(); 
     }
     console.log(lights[0].note, lights[11].note);
 
@@ -69,6 +71,14 @@ function draw() {
         let c = area.get(0, 0);
         let brightness = (c[0] + c[1] + c[2]) / 3;
         light.flashOn = brightness > threshold; 
+    }
+
+    for (let light of lights) {
+        if (light.flashOn) {
+            light.osc.amp(0.08, 0.02); 
+        } else {
+            light.osc.amp(0,0.1); 
+        }
     }
 
     //marker
