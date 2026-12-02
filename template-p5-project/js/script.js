@@ -9,16 +9,17 @@
 
 let vid;
 let flashOn = false; 
-const threshold = 150; 
+const threshold = 60; 
 
 let lightX = 330; 
 let lightY = 400; 
+const size = 50; 
 
 /**
  * Setup creates canvas
 */
 function setup() {
-    createCanvas(windowWidth, windowHeight);
+    createCanvas(1280, 720);
 
     //creates the file uploaded to the sketch
     vid = createVideo(['/assets/images/IMG_3576.mp4']);
@@ -37,29 +38,37 @@ function draw() {
 
     const scale = 0.6;
 
-    //fits video in canvas
     const ratio = vid.elt.videoWidth / vid.elt.videoHeight || 16/9;
     let w = width * scale; 
     let h = w/ratio; 
-    if (h > height * scale) {
-        h = height * scale; 
-        w = h * ratio; 
-    }
 
     image(vid, (width - w)/2, (height - h) / 2, w, h);
 
-    //read pixel under mouse
-
-    let c = get(lightX, lightY); 
-    let brightness = (red(c) + green(c) + blue(c)) /3; 
+    let area = get(lightX - size / 2, lightY - size / 2, size, size);
+    area.resize(1, 1);
+    let c = area.get(0, 0);
+    let brightness = (c[0] + c[1] + c[2]) / 3;
 
     flashOn = brightness > threshold; 
 
+    // //fits viddeo in canvas
+    // if (h > height * scale) {
+    //     h = height * scale; 
+    //     w = h * ratio; 
+    // }
+
+    //read pixel under mouse
+
+    // let c = get(lightX, lightY); 
+    // let brightness = (red(c) + green(c) + blue(c)) /3; 
+
+    // flashOn = brightness > threshold; 
+
     //marker
-    noFill(); 
-    strokeWeight(2); 
-    stroke(flashOn ? color(255, 179, 71): color(120));
-    circle(lightX,lightY, 30); 
+    noFill(255); 
+    strokeWeight(0.5); 
+    stroke(flashOn ? color(255, 179, 71): color(100));
+    circle(lightX,lightY, size, size); 
 
     text(round(brightness),20,30);
 
@@ -70,11 +79,7 @@ function keyPressed() {
     else vid.elt.pause(); 
 }
 
-function windowResized() {
-    resizeCanvas(windowWidth, windowHeight);
-}
-
 function mousePressed() {
     lightX = mouseX; 
-    lihgtY = mouseY; 
+    lightY = mouseY; 
 }
