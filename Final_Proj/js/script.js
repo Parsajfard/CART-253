@@ -59,6 +59,15 @@ function setup() {
 function draw() {
     background(15); 
 
+    if (!started) {
+        push(); 
+        fill(255);
+        textSize(29); 
+        text("press space bar to begin ", 480, 360); 
+        return; 
+        pop(); 
+    }
+
     const scale = 0.6;
 
     const ratio = vid.elt.videoWidth / vid.elt.videoHeight || 16/9;
@@ -104,6 +113,7 @@ pop();
 
 function keyPressed() { 
     if (key === ' ') {
+        started = true; 
         userStartAudio(); 
         if (vid.elt.paused) vid.elt.play(); 
         else vid.elt.pause(); 
