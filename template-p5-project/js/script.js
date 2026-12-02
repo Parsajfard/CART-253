@@ -9,7 +9,7 @@
 
 let vid;
 let flashOn = false; 
-const threshold = 60; 
+const threshold = 50; 
 
 let lightX = 330; 
 let lightY = 400; 
@@ -24,6 +24,10 @@ let next = 0;
 function setup() {
     createCanvas(1280, 720);
     pixelDensity(1); 
+
+    for (let i = 0; i < 12; i++) {
+        lights.push({x:100 + i * 40, y: 50, flashOn: false});
+    }
 
     //creates the file uploaded to the sketch
     vid = createVideo(['/assets/images/IMG_3576.mp4']);
@@ -49,24 +53,30 @@ function draw() {
     image(vid, (width - w)/2, (height - h) / 2, w, h);
 
     for (let light of lights) {
-        let area = get(lightX - size / 2, lightY - size / 2, size, size);
+        let area = get(light.x - size / 2, light.y - size / 2, size, size);
         area.resize(1, 1);
         let c = area.get(0, 0);
         let brightness = (c[0] + c[1] + c[2]) / 3;
-        flashOn = brightness > threshold; 
+        light.flashOn = brightness > threshold; 
     }
 
     //marker
-    for (let i = 0; i < lights.lenght; i++) {
+    for (let i = 0; i < lights.length; i++) {
     noFill(255); 
     strokeWeight(0.5); 
     stroke(lights[i].flashOn ? color(255, 179, 71): color(100));
-    circle(lights[i].x,light[i].y, size,); 
+    circle(lights[i].x,lights[i].y, size,); 
     
     text(round(brightness),20,30);
     fill(255); 
     text(i+1,lights[i].x-4, lights[i].y +5); 
     }
+
+push(); 
+noStroke(); 
+fill(255); 
+text("click to place next light sensor" + (next + 1), 20,30); 
+pop(); 
 
 }
 
@@ -76,6 +86,8 @@ function keyPressed() {
 }
 
 function mousePressed() {
-    lightX = mouseX; 
-    lightY = mouseY; 
+    lights[next].x = mouseX; 
+    lights[next].y = mouseY; 
+    console.log("light"+ (next+1) + ":" + mouseX + "," + mouseY); 
+    next = (next+1) % 12;
 }
