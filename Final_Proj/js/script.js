@@ -63,7 +63,7 @@ function setup() {
  * 
 */
 function draw() {
-    background(15); 
+    background(10); 
 
     // prompts user to press space bar if they haven't yet
     if (!started) {
@@ -122,14 +122,14 @@ function draw() {
 push(); 
 noStroke(); 
 fill(255); 
-text("click to place next light sensor" + (next + 1), 20,30); 
+text("click to place next light sensor " + (next + 1), 20,30); 
 pop(); 
 
 createNotesPrompt(); 
 
 //draws circles based off of light flashes and moves to right
 for (let i = circles.length - 1; i >=0; i--) {
-    circles[i].x +=4; 
+    circles[i].x += 4; 
     stroke(255); 
     noFill(0); 
     circle(circles[i].x, circles[i].y,20); 
