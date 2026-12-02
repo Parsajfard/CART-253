@@ -60,11 +60,13 @@ function draw() {
     for (let i = 0; i < lights.lenght; i++) {
     noFill(255); 
     strokeWeight(0.5); 
-    stroke(flashOn ? color(255, 179, 71): color(100));
-    circle(lightX,lightY, size, size); 
-    }
-
+    stroke(lights[i].flashOn ? color(255, 179, 71): color(100));
+    circle(lights[i].x,light[i].y, size,); 
+    
     text(round(brightness),20,30);
+    fill(255); 
+    text(i+1,lights[i].x-4, lights[i].y +5); 
+    }
 
 }
 
