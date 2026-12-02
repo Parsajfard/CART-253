@@ -48,18 +48,21 @@ function draw() {
 
     image(vid, (width - w)/2, (height - h) / 2, w, h);
 
-    let area = get(lightX - size / 2, lightY - size / 2, size, size);
-    area.resize(1, 1);
-    let c = area.get(0, 0);
-    let brightness = (c[0] + c[1] + c[2]) / 3;
-
-    flashOn = brightness > threshold; 
+    for (let light of lights) {
+        let area = get(lightX - size / 2, lightY - size / 2, size, size);
+        area.resize(1, 1);
+        let c = area.get(0, 0);
+        let brightness = (c[0] + c[1] + c[2]) / 3;
+        flashOn = brightness > threshold; 
+    }
 
     //marker
+    for (let i = 0; i < lights.lenght; i++) {
     noFill(255); 
     strokeWeight(0.5); 
     stroke(flashOn ? color(255, 179, 71): color(100));
     circle(lightX,lightY, size, size); 
+    }
 
     text(round(brightness),20,30);
 
