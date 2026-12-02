@@ -98,7 +98,6 @@ noStroke();
 fill(255); 
 text("click to place next light sensor" + (next + 1), 20,30); 
 pop(); 
-
 }
 
 function keyPressed() { 
@@ -114,4 +113,4 @@ function mousePressed() {
     lights[next].y = mouseY; 
     console.log("light"+ (next+1) + ":" + mouseX + "," + mouseY); 
     next = (next+1) % 12;
-}
+}x
