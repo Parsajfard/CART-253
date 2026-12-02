@@ -119,6 +119,17 @@ pop();
 
 createNotesPrompt(); 
 
+for (let i = circles.length - 1; i >=0; i--) {
+    circles[i].x +=4; 
+    noStroke(); 
+    fill(255,180,20+[i]); 
+    circle(circles[i].x, circles[i].y,20); 
+
+    if (circles[i].x > width +10) {
+        circles.splice(i,1);
+    }
+}
+
 }
 
 function keyPressed() { 
