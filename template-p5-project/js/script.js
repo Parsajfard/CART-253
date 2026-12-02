@@ -20,6 +20,7 @@ const size = 50;
 */
 function setup() {
     createCanvas(1280, 720);
+    pixelDensity(1); 
 
     //creates the file uploaded to the sketch
     vid = createVideo(['/assets/images/IMG_3576.mp4']);
@@ -50,19 +51,6 @@ function draw() {
     let brightness = (c[0] + c[1] + c[2]) / 3;
 
     flashOn = brightness > threshold; 
-
-    // //fits viddeo in canvas
-    // if (h > height * scale) {
-    //     h = height * scale; 
-    //     w = h * ratio; 
-    // }
-
-    //read pixel under mouse
-
-    // let c = get(lightX, lightY); 
-    // let brightness = (red(c) + green(c) + blue(c)) /3; 
-
-    // flashOn = brightness > threshold; 
 
     //marker
     noFill(255); 
