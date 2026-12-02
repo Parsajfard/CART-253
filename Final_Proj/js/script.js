@@ -43,7 +43,7 @@ function setup() {
 
 
     //creates the file uploaded to the sketch
-    vid = createVideo('CART-253/Final_Proj/assets/images/IMG_3576.mp4');
+    vid = createVideo('assets/images/IMG_3576.mp4');
     vid.hide(); 
 
     //mute video
