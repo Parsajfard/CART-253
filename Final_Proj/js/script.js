@@ -64,8 +64,8 @@ function draw() {
         fill(255);
         textSize(29); 
         text("press space bar to begin ", 480, 360); 
+        pop();  
         return; 
-        pop(); 
     }
 
     const scale = 0.6;
