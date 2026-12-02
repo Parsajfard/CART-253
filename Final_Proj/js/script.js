@@ -109,6 +109,9 @@ noStroke();
 fill(255); 
 text("click to place next light sensor" + (next + 1), 20,30); 
 pop(); 
+
+createNotesPrompt(); 
+
 }
 
 function keyPressed() { 
@@ -125,4 +128,12 @@ function mousePressed() {
     lights[next].y = mouseY; 
     console.log("light"+ (next+1) + ":" + mouseX + "," + mouseY); 
     next = (next+1) % 12;
+}
+
+function createNotesPrompt() {
+    push(); 
+    fill(255); 
+    textSize(15); 
+    text("click on lights to create notes", 480,620); 
+    textSize(12); 
 }
