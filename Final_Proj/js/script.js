@@ -7,11 +7,12 @@
 
 "use strict";
 
-let vid;
-let flashOn = false; 
-const threshold = 50; 
+//video
+let vid; //video
+let flashOn = false; //variable for when flash is on
+const threshold = 50; //brightness threshold
 
-let started = false; 
+let started = false; //started variable for 
 
 let lightX = 330; 
 let lightY = 400; 
@@ -22,7 +23,7 @@ let next = 0;
 
 let circles = [];
 
-//music notes 
+//music note values in A pentatonic scale
 const notes = [220, 261.63, 293.66, 329.63, 392, 440, 523.35, 587.33, 659.25, 783.99, 880, 1046.5]
 
 /**
@@ -32,15 +33,17 @@ function setup() {
     createCanvas(1280, 720);
     pixelDensity(1); 
 
+    //for loop for the detection of each light
     for (let i = 0; i < 12; i++) {
         lights.push({
-            x:100 + i * 40, 
-            y: 50, flashOn: false,
-            wasOn: false, 
+            x:100 + i * 40, //lines them up at top left
+            y: 50, 
+            flashOn: false,
+            wasOn: false, //used for cirles
             note: notes[i],
             osc: new p5.Oscillator('sine')
         });
-        lights[i].osc.freq(lights[i].note);
+        lights[i].osc.freq(lights[i].note); //sets oscillator's pitch to stored note
         lights[i].osc.amp(0); 
         lights[i].osc.start(); 
     }
@@ -54,14 +57,15 @@ function setup() {
     //mute video
     vid.elt.muted = true;
     vid.elt.loop = true; 
-    vid.elt.setAttribute('playsinline','');
 }
+
 /**
  * 
 */
 function draw() {
     background(15); 
 
+    // prompts user to press space bar if they haven't yet
     if (!started) {
         push(); 
         fill(255);
@@ -71,19 +75,20 @@ function draw() {
         return; 
     }
 
-    const scale = 0.6;
-
+    // scaling the video 
+    const scale = 0.6; //video takes up 60% of canvas
     const ratio = vid.elt.videoWidth / vid.elt.videoHeight || 16/9;
     let w = width * scale; 
     let h = w/ratio; 
 
     image(vid, (width - w)/2, (height - h) / 2, w, h);
 
+    //for loop that "gets" pixel of each light, finds average value and compares to threshhold
     for (let light of lights) {
         let area = get(light.x - size / 2, light.y - size / 2, size, size);
-        area.resize(1, 1);
-        let c = area.get(0, 0);
-        let brightness = (c[0] + c[1] + c[2]) / 3;
+        area.resize(1, 1); //shrinks pixels to one average pixel
+        let c = area.get(0, 0); //reads pixel and lists of colour values
+        let brightness = (c[0] + c[1] + c[2]) / 3; //adds RGB and gets avg
         light.flashOn = brightness > threshold; 
         if (light.flashOn && !light.wasOn) {
             circles.push({x:0, y:height-40});
@@ -91,6 +96,7 @@ function draw() {
         light.wasOn = light.flashOn; 
     }
 
+    //for loop that turns on oscillator when flash of lights is on
     for (let light of lights) {
         if (light.flashOn) {
             light.osc.amp(0.08, 0.02); 
@@ -99,18 +105,20 @@ function draw() {
         }
     }
 
-    //marker
+    //marker for each light
     for (let i = 0; i < lights.length; i++) {
     noFill(255); 
     strokeWeight(0.5); 
     stroke(lights[i].flashOn ? color(255, 179, 71): color(100));
     circle(lights[i].x,lights[i].y, size,); 
     
+    //text that shows light brightness value for each light
     text(round(brightness),20,30);
     fill(255); 
     text(i+1,lights[i].x-4, lights[i].y +5); 
     }
 
+//prompts user to click on lights
 push(); 
 noStroke(); 
 fill(255); 
@@ -119,6 +127,7 @@ pop();
 
 createNotesPrompt(); 
 
+//draws circles based off of light flashes and moves to right
 for (let i = circles.length - 1; i >=0; i--) {
     circles[i].x +=4; 
     stroke(255); 
@@ -131,7 +140,7 @@ for (let i = circles.length - 1; i >=0; i--) {
 }
 
 }
-
+//start video if user presses space bar
 function keyPressed() { 
     if (key === ' ') {
         started = true; 
@@ -140,7 +149,7 @@ function keyPressed() {
         else vid.elt.pause(); 
 }
 }
-
+//when mouse pressed, assign light x and y to mouse x and y, then move to next in array
 function mousePressed() {
     lights[next].x = mouseX; 
     lights[next].y = mouseY; 
@@ -148,6 +157,7 @@ function mousePressed() {
     next = (next+1) % 12;
 }
 
+//function to draw user prompt 
 function createNotesPrompt() {
     push(); 
     fill(255); 
