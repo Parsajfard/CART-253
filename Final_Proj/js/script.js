@@ -20,6 +20,8 @@ const size = 50;
 let lights = [];
 let next = 0; 
 
+let circles = [];
+
 //music notes 
 const notes = [220, 261.63, 293.66, 329.63, 392, 440, 523.35, 587.33, 659.25, 783.99, 880, 1046.5]
 
@@ -34,6 +36,7 @@ function setup() {
         lights.push({
             x:100 + i * 40, 
             y: 50, flashOn: false,
+            wasOn: false, 
             note: notes[i],
             osc: new p5.Oscillator('sine')
         });
