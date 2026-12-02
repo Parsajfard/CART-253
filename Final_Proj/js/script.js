@@ -88,7 +88,7 @@ function draw() {
         if (light.flashOn && !light.wasOn) {
             circles.push({x:0, y:height-40});
         }
-        light.wasOn = light.flasOn; 
+        light.wasOn = light.flashOn; 
     }
 
     for (let light of lights) {
