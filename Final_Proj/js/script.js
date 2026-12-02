@@ -11,6 +11,8 @@ let vid;
 let flashOn = false; 
 const threshold = 50; 
 
+let started = false; 
+
 let lightX = 330; 
 let lightY = 400; 
 const size = 50; 
