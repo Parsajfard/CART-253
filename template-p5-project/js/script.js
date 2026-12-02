@@ -29,7 +29,12 @@ function setup() {
     pixelDensity(1); 
 
     for (let i = 0; i < 12; i++) {
-        lights.push({x:100 + i * 40, y: 50, flashOn: false});
+        lights.push({
+            x:100 + i * 40, 
+            y: 50, flashOn: false,
+            note: notes[i],
+            osc: new p5.Oscillator('sine)')
+        });
     }
 
     //creates the file uploaded to the sketch
