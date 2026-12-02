@@ -15,6 +15,9 @@ let lightX = 330;
 let lightY = 400; 
 const size = 50; 
 
+let lights = [];
+let next = 0; 
+
 /**
  * Setup creates canvas
 */
