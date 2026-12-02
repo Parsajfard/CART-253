@@ -33,9 +33,12 @@ function setup() {
             x:100 + i * 40, 
             y: 50, flashOn: false,
             note: notes[i],
-            osc: new p5.Oscillator('sine)')
+            osc: new p5.Oscillator('sine')
         });
+        lights[i].osc.freq(lights[i].note);
     }
+    console.log(lights[0].note, lights[11].note);
+
 
     //creates the file uploaded to the sketch
     vid = createVideo(['/assets/images/IMG_3576.mp4']);
@@ -89,8 +92,11 @@ pop();
 }
 
 function keyPressed() { 
-    if (vid.elt.paused) vid.elt.play(); 
-    else vid.elt.pause(); 
+    if (key === ' ') {
+        userStartAudio(); 
+        if (vid.elt.paused) vid.elt.play(); 
+        else vid.elt.pause(); 
+}
 }
 
 function mousePressed() {
