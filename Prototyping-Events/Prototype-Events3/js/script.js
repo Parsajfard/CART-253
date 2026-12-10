@@ -49,6 +49,12 @@ function drawBall() {
     fill(255,0,0); 
     circle(ballX, ballY, 30); 
     pop(); 
+
+    if (flying) {
+        speedY +=0.3; 
+        ballX +=speedX; 
+        ballY += speedY; 
+    }
 }
 
 function drawSlingShot() { 
