@@ -1,16 +1,14 @@
 /**
- * Title of Project
- * Author Name
+ * Events 3
+ * Parsa Fard
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * This is a slingshot ball game
  */
 
 "use strict";
 
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
-*/
+ * Setup creates canvas
 function setup() {
 
 }
