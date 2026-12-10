@@ -7,6 +7,10 @@
 
 "use strict";
 
+
+let circleColour = "red";
+
+
 /**
  * Setup creates Canvas and background
 */
@@ -16,6 +20,8 @@ function setup() {
 
 }
 
+//standard circle colour
+let circleColour = "red";
 
 /**
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
@@ -30,4 +36,14 @@ function mousePressed() {
     fill(circleColour); 
     circle(mouseX, mouseY, 50); 
     pop(); 
+}
+
+function keyPressed() {
+    if (key === "r") {
+        circleColour = "red"; 
+    } else if (key === "g") {
+        circleColour = "green" ; 
+    } else if (key === "b") {
+        circleColour= "blue";
+    }
 }
