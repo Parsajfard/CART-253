@@ -28,6 +28,8 @@ let circleColour = "red";
 */
 function draw() {
 
+    textIndicator(); 
+
 }
 //Places a circle where mouse is pressed
 function mousePressed() {
@@ -46,4 +48,8 @@ function keyPressed() {
     } else if (key === "b") {
         circleColour= "blue";
     }
+}
+
+function textIndicator() {
+    text("circle colour is: " + circleColour,20,30);
 }
