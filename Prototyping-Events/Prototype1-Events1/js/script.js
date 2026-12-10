@@ -35,6 +35,7 @@ function draw() {
     background(200,240,300); 
 
     drawPenguin(); 
+    penguinJump(); 
 
 }
 
@@ -69,4 +70,18 @@ function drawPenguin() {
 
 }
 
-function penguinJump() { }
+function penguinJump() {
+    if (goingUp) {
+        penguinY -= 5; 
+        if (penguinY <= ground - jumpHeight) {
+            goingUp = flase; 
+            goingDown = true; 
+        }
+    } else if (goingDown) {
+        penguinY += 5; 
+        if (penguinY >=ground) {
+            penguinY = ground; 
+            goingDown = false; 
+        }
+    }
+ }
