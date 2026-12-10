@@ -29,7 +29,7 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * Draw creates background and calls functions
 */
 function draw() {
     background(200,240,300); 
@@ -73,7 +73,7 @@ function drawPenguin() {
     text("Jump height: " + jumpHeight, 50, 50);
 }
 
-
+//function makes penguin go up if goingUp is true and go down if goingDown is true
 function penguinJump() {
     if (goingUp) {
         penguinY -= 5; 
@@ -89,13 +89,14 @@ function penguinJump() {
         }
     }
  }
-
+//mousePressed makes penguin go up if its not already going up or down
  function mousePressed() {
     if (!goingUp && !goingDown) {
         goingUp = true; 
     }
  }
 
+ //mouseWheel increases jump height 
  function mouseWheel(event) {
     if (event.delta < 0) {
         jumpHeight+=10; 
@@ -106,6 +107,7 @@ function penguinJump() {
     return false; 
  }
 
+ //text function to prompt user
  function textPrompt() { 
     text("Press mouse to jump, scroll mouse wheel to increase jump", 100, 470); 
  }
