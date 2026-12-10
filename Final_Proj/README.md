@@ -2,7 +2,7 @@
 
 Parsa Fard
 
-[View this project online](URL_FOR_THE_RUNNING_PROJECT)
+[View this project online]((https://parsajfard.github.io/CART-253/Final_Proj/))
 
 ## Week 1
 
