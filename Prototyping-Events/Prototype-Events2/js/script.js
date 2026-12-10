@@ -8,8 +8,6 @@
 "use strict";
 
 
-let circleColour = "red";
-
 
 /**
  * Setup creates Canvas and background
@@ -27,10 +25,9 @@ let circleColour = "red";
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
 function draw() {
-
-    textIndicator(); 
-
+colourIndicator(); 
 }
+
 //Places a circle where mouse is pressed
 function mousePressed() {
     push(); 
@@ -50,6 +47,20 @@ function keyPressed() {
     }
 }
 
-function textIndicator() {
-    text("circle colour is: " + circleColour,20,30);
+function colourIndicator() {
+
+    push(); 
+    noStroke(); 
+    fill(230); 
+    rect(0,0,220,35); 
+    pop(); 
+
+    if (circleColour === "red") {
+        text("circle colour is: red ",20,20); 
+    } else if (circleColour === "green") {
+        text("circle colour is: green ",20,20); 
+    } else if (circleColour === "blue") {
+        text("circle colour is: blue ", 20,20 )
+    }
+    
 }
