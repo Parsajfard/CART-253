@@ -13,6 +13,12 @@ let penguinY = 300;
 const penguinHeight = 140; 
 const penguinWidth = 90; 
 
+let ground = 400; 
+let jumpHeight= 100; 
+let goingUp = false;
+let goingDown = false;  
+
+
 /** 
  * Setup Creates Canvas and background
 */
@@ -62,3 +68,5 @@ function drawPenguin() {
     pop(); 
 
 }
+
+function penguinJump() { }
