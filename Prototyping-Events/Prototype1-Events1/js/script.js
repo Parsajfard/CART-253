@@ -87,9 +87,19 @@ function penguinJump() {
  }
 
  function mousePressed() {
-    if (goingUp = false && goingDown = false) {
+    if (goingUp = false && !goingDown) {
         goingUp = true; 
     }
+ }
+
+ function mouseWheel(event) {
+    if (event.delta < 0) {
+        jumpHeight+=10; 
+        if (jumpHeight > ground) {
+            jumpHeight = ground; 
+        }
+    }
+    return false; 
  }
 
 
