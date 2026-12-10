@@ -8,6 +8,8 @@
 "use strict";
 
 //penguin size
+let penguinX = 250; 
+let penguinY = 300; 
 const penguinHeight = 140; 
 const penguinWidth = 90; 
 
@@ -31,9 +33,17 @@ function draw() {
 }
 
 function drawPenguin() {
+
+    //body
     push(); 
     noStroke(); 
     fill(0); 
-    rect(250 - penguinWidth/2,300,penguinWidth, penguinHeight);
+    rect(penguinX - penguinWidth/2,penguinY,penguinWidth, penguinHeight,40);
     pop(); 
+
+    //face
+    push(); 
+    fill(255); 
+    circle(penguinX, penguinY+45, 70,40);
+
 }
