@@ -38,6 +38,12 @@ function draw() {
 }
 
 function drawBall() { 
+
+    //ball dragging 
+    if (dragging) { 
+        ballX = mouseX; 
+        ballY = mouseY; 
+    }
     push(); 
     noStroke(); 
     fill(255,0,0); 
@@ -47,7 +53,7 @@ function drawBall() {
 
 function drawSlingShot() { 
     //band
-    psuh(); 
+    push(); 
     stroke(120,70,20); 
     strokeWeight(4); 
     line(startX, startY, ballX, ballY); 
@@ -59,4 +65,10 @@ function drawSlingShot() {
     strokeWeight(8); 
     line(startX, startY, startX, height); 
     pop(); 
+}
+
+function mousePressed() {
+    if (!flying && dist(mouseX, mouseY, ballX, ballY)< 15) {
+        dragging = true; 
+    }
 }
