@@ -36,6 +36,7 @@ function draw() {
 
     drawPenguin(); 
     penguinJump(); 
+    textPrompt(); 
 
 }
 
@@ -104,5 +105,10 @@ function penguinJump() {
     }
     return false; 
  }
+
+ function textPrompt() { 
+    text("Press mouse to jump, scroll mouse wheel to increase jump", 100, 470); 
+ }
+ 
 
 
