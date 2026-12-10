@@ -7,7 +7,8 @@
 
 "use strict";
 
-const penguinHeight = 60; 
+//penguin size
+const penguinHeight = 140; 
 const penguinWidth = 90; 
 
 /** 
@@ -25,4 +26,14 @@ function setup() {
 function draw() {
     background(200,240,300); 
 
+    drawPenguin(); 
+
+}
+
+function drawPenguin() {
+    push(); 
+    noStroke(); 
+    fill(0); 
+    rect(250 - penguinWidth/2,300,penguinWidth, penguinHeight);
+    pop(); 
 }
