@@ -8,7 +8,7 @@
 "use strict";
 
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
+ * Setup creates Canvas and background
 */
 function setup() {
     createCanvas(500,500); 
@@ -22,4 +22,12 @@ function setup() {
 */
 function draw() {
 
+}
+//Places a circle where mouse is pressed
+function mousePressed() {
+    push(); 
+    noStroke(); 
+    fill(circleColour); 
+    circle(mouseX, mouseY, 50); 
+    pop(); 
 }
