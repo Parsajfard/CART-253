@@ -85,3 +85,11 @@ function penguinJump() {
         }
     }
  }
+
+ function mousePressed() {
+    if (goingUp = false && goingDown = false) {
+        goingUp = true; 
+    }
+ }
+
+
