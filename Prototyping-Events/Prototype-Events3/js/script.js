@@ -66,9 +66,18 @@ function drawSlingShot() {
     line(startX, startY, startX, height); 
     pop(); 
 }
-
+//allow ball to move if mouse is pressed and ball not flying
 function mousePressed() {
     if (!flying && dist(mouseX, mouseY, ballX, ballY)< 15) {
         dragging = true; 
+    }
+}
+
+function mouseReleased() {
+    if (dragging) {
+        dragging = false; 
+        flying = true; 
+        speedX = (startX- ballX) * 0.15; 
+        speedY = (startY- ballY) * 0.15; 
     }
 }
