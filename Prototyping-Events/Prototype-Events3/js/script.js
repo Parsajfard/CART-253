@@ -13,6 +13,11 @@ const startY = 350;
 let ballX = startX; 
 let ballY= startY; 
 
+let speedX = 0; 
+let speedY = 0; 
+let dragging = false; 
+let flying = false; 
+
 /**
  * Setup creates canvas
 */
@@ -41,9 +46,17 @@ function drawBall() {
 }
 
 function drawSlingShot() { 
+    //band
     psuh(); 
     stroke(120,70,20); 
     strokeWeight(4); 
     line(startX, startY, ballX, ballY); 
+    pop(); 
+
+    //post
+    push(); 
+    stroke(120,70,20); 
+    strokeWeight(8); 
+    line(startX, startY, startX, height); 
     pop(); 
 }
