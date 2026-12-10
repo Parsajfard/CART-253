@@ -7,6 +7,9 @@
 
 "use strict";
 
+const penguinHeight = 60; 
+const penguinWidth = 90; 
+
 /** 
  * Setup Creates Canvas and background
 */
@@ -21,4 +24,5 @@ function setup() {
 */
 function draw() {
     background(200,240,300); 
+
 }
