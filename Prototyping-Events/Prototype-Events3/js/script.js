@@ -27,7 +27,7 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * Draw calls function
 */
 function draw() {
     background(230); 
@@ -50,10 +50,18 @@ function drawBall() {
     circle(ballX, ballY, 30); 
     pop(); 
 
+    //if flying is true, ball moves
     if (flying) {
         speedY +=0.3; 
         ballX +=speedX; 
         ballY += speedY; 
+
+        //resets ball to start if it exits the frame
+        if (ballX > width || ballX < 0 || ballY > height) { 
+            ballX = startX; 
+            ballY = startY; 
+            flying = false; 
+        }
     }
 }
 
