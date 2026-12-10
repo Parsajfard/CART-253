@@ -68,7 +68,10 @@ function drawPenguin() {
     triangle(penguinX-6, penguinY+50, penguinX+6, penguinY+50, penguinX, penguinY+70)
     pop(); 
 
+    //text to indicate jump height
+    text("Jump height: " + jumpHeight, 50, 50);
 }
+
 
 function penguinJump() {
     if (goingUp) {
