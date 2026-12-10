@@ -13,7 +13,7 @@ let penguinY = 300;
 const penguinHeight = 140; 
 const penguinWidth = 90; 
 
-let ground = 400; 
+let ground = 300; 
 let jumpHeight= 100; 
 let goingUp = false;
 let goingDown = false;  
@@ -74,7 +74,7 @@ function penguinJump() {
     if (goingUp) {
         penguinY -= 5; 
         if (penguinY <= ground - jumpHeight) {
-            goingUp = flase; 
+            goingUp = false; 
             goingDown = true; 
         }
     } else if (goingDown) {
@@ -87,7 +87,7 @@ function penguinJump() {
  }
 
  function mousePressed() {
-    if (goingUp = false && !goingDown) {
+    if (!goingUp && !goingDown) {
         goingUp = true; 
     }
  }
