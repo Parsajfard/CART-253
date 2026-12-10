@@ -45,5 +45,13 @@ function drawPenguin() {
     push(); 
     fill(255); 
     circle(penguinX, penguinY+45, 70,40);
+    pop(); 
+
+    //eyes 
+    push(); 
+    fill(0); 
+    circle(penguinX-15, penguinY+40, 15); 
+    circle(penguinX+15, penguinY+40, 15); 
+    pop(); 
 
 }
