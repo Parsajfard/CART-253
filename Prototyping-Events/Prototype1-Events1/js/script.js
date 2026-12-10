@@ -54,4 +54,11 @@ function drawPenguin() {
     circle(penguinX+15, penguinY+40, 15); 
     pop(); 
 
+    //beak 
+    push(); 
+    noStroke(); 
+    fill(255,140,0); 
+    triangle(penguinX-6, penguinY+50, penguinX+6, penguinY+50, penguinX, penguinY+70)
+    pop(); 
+
 }
