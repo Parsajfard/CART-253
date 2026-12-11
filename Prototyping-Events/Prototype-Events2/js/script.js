@@ -26,6 +26,8 @@ let circleColour = "red";
 */
 function draw() {
 colourIndicator(); 
+
+text("type r, g, or b to change circle colour, then press on canvas", 100,450);
 }
 
 //Places a circle where mouse is pressed
