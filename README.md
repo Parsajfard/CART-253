@@ -11,8 +11,8 @@ Here is a link ot the project I lead at Concordia University's Innovation Lab" A
 
 Prototype #1: Penguin Jump 
 
-[Web Link] (https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events1/)
-[Repo Link] (https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events1)
+[Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events1/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events1)
 
 <img width="733" height="602" alt="Screenshot 2026-12-11 at 5 28 10 PM" src="https://github.com/user-attachments/assets/29bedfd4-bce4-4344-842a-12ddd958e746" />
 
