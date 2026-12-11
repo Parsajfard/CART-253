@@ -16,6 +16,18 @@ Prototype #1: Penguin Jump
 
 <img width="733" height="602" alt="Screenshot 2026-12-11 at 5 28 10 PM" src="https://github.com/user-attachments/assets/29bedfd4-bce4-4344-842a-12ddd958e746" />
 
+Prototype #2: R,G,B Circles
+
+[Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events2/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events2)
+
+<img width="741" height="703" alt="Screenshot 2026-12-11 at 5 32 57 PM" src="https://github.com/user-attachments/assets/e3243497-0d6a-4c7c-9e3f-df8f3442d9fd" />
+
+Prototype #3: Slingshot 
+
+[Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events2/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events2)
+
 
 ## Prototyping-Conditionals
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
