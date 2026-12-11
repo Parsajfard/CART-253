@@ -22,6 +22,17 @@ For my last prototype, I decided to go into a more experimental abstract directi
 
 Overall, I can feel myself becoming more comfortable with breaking down an idea into organized code and certain syntax is becoming muscle memory. 
 
+## Events 
+
+For my first prototype, I made a penguin that jumps up and down when the mouse is pressed, and you can make it jump higher by scrolling up on the mouse wheel. To do this, I used the mousePressed and mouseWheel event handlers. When the mouse is pressed, the penguin moves up 5 pixels every frame until it reaches the jump height, and then it comes back down until it lands on the ground. Each time the mouse wheel is scrolled up, the jump height goes up by 10, but I set a maximum so the penguin can't jump past the top of the 500 pixel canvas. I also learned new ways of writing if statements, where a "!" before a variable checks that the variable is false. I used goingUp and goingDown variables so that once the penguin is jumping, it can't jump again until it lands. While making this, I ran into a bug where the penguin wouldn't jump at all because I wrote goingUp = false instead of !goingUp. This reminded me of the difference between setting a variable and checking it.
+
+For my second prototype, I made a simple drawing tool where a circle is placed wherever the mouse is pressed, and the colour of the circle can be changed to red, green or blue using the R, G and B keys. To do this, I used the mousePressed and keyPressed event handlers. In keyPressed, I used if statements that check which key was pressed with key === "r", and then change the circleColour variable. I only drew the background once in setup, so the circles stay on the canvas instead of being erased every frame. I also added a colour indicator that shows which colour is selected, but the text kept writing on top of itself because the background was never redrawn. I fixed this by drawing a rectangle the same colour as the background behind the text before writing it again.
+
+For my third prototype, I made a slingshot game where you press on a ball, drag it back, and let go to launch. To do this, I used the mousePressed and mouseReleased event handlers. In mousePressed, I used dist() to check if the mouse is on the ball before it starts dragging. In mouseReleased, the ball is launched, and its speed depends on how far it was pulled back. A longer pull also makes it fly faster. I also added gravity so the ball curves down, and when it goes off the screen it goes back to its starting point on the slingshot..
+
+Overall, I learned a lot about how to order event handlers, and how they interact with different conditional statements. 
+
+
 
 
 
