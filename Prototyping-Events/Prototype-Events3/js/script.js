@@ -35,6 +35,8 @@ function draw() {
     drawBall(); 
     drawSlingShot(); 
 
+    text("pull back ball with mouse and release to launch", 20,30); 
+
 }
 
 function drawBall() { 
