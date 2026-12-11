@@ -25,8 +25,8 @@ Prototype #2: R,G,B Circles
 
 Prototype #3: Slingshot 
 
-[Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events2/)
-[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events2)
+[Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events3/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events3)
 
 
 ## Prototyping-Conditionals
