@@ -28,6 +28,8 @@ Prototype #3: Slingshot
 [Web Link](https://parsajfard.github.io/CART-253/Prototyping-Events/Prototype-Events3/)
 [Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Prototyping-Events/Prototype-Events3)
 
+<img width="729" height="712" alt="Screenshot 2026-12-11 at 5 39 56 PM" src="https://github.com/user-attachments/assets/38580f3f-d8cb-4fda-864c-17fe5471e56e" />
+
 
 ## Prototyping-Conditionals
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
