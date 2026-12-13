@@ -33,4 +33,19 @@ function setup() {
 function draw() {
     background(230);
 
+    drawJar(jar); 
+
+}
+
+function drawJar(j) {
+    //jar
+    noFill();
+    stroke(80);
+    strokeWeight(3);
+    rect(j.x, j.y, j.w, j.h, 20);
+
+    //lid
+    fill(120); 
+    noStroke(); 
+    rect(j.x-10, j.y-20,j.w + 20,20,5)
 }
