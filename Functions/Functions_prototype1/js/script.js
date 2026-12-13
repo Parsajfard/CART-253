@@ -3,14 +3,27 @@
  * Parsa Fard
  * 
  * A program that demonstrated JavaScript object paramaters 
-
+*///
 "use strict";
+
+let jar = { 
+    x: 100, 
+    y: 80, 
+    w: 200, 
+    h: 260 
+};
+let fly = { 
+    x: 200, 
+    y: 200, 
+    size: 6, 
+    speed: 6 
+};
 
 /**
  * Setup creates canvas 
 */
 function setup() {
-
+    reateCanvas(400,400); 
 }
 
 
