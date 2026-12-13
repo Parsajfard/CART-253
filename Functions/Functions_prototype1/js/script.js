@@ -23,7 +23,7 @@ let fly = {
  * Setup creates canvas 
 */
 function setup() {
-    reateCanvas(400,400); 
+    createCanvas(400,400); 
 }
 
 
@@ -31,5 +31,6 @@ function setup() {
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
 function draw() {
+    background(230);
 
 }
