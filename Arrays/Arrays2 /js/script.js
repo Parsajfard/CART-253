@@ -38,4 +38,13 @@ function draw() {
     push(); 
     fill(100); 
     rect(jar.x, jar.y-30, jar.w, jar.h/8,50); 
+
+    for (let fly of flies) {
+        fly.x = constrain(fly.x + random(-5,5), jar.x+5, jar.x+ jar.w - 5);
+        fly.y = constrain(fly.y + random(-5,5), jar.y + 5, jar.y + jar.h -5); 
+        push(); 
+        noStroke(); 
+        circle(fly.x, fly.y, 20);  
+        pop(); 
+    }
 }
