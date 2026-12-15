@@ -15,8 +15,6 @@ let jar = {
 let fly = { 
     x: 200, 
     y: 200, 
-    size: 6, 
-    speed: 6 
 };
 
 /**
@@ -28,15 +26,19 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * Draw calls functions and assigns object variables to fly drawing
 */
 function draw() {
     background(230);
 
     drawJar(jar); 
 
+    fly = moveFly(fly,jar);
+    fill(0); 
+    circle(fly.x, fly.y, 10); 
 }
 
+//draw jar
 function drawJar(j) {
     //jar
     noFill();
@@ -48,4 +50,11 @@ function drawJar(j) {
     fill(120); 
     noStroke(); 
     rect(j.x-10, j.y-20,j.w + 20,20,5)
+}
+
+//create new random fly coordinates 
+function moveFly(f,j) {
+    let x = constrain(f.x + random(-5,5), j.x + 5, j.x + j.w - 5); 
+    let y = constrain(f.y + random(-5,5), j.y + 5, j.y + j.h - 5); 
+    return {x:x, y:y}; 
 }
