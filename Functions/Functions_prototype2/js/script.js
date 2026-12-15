@@ -7,10 +7,17 @@
 
 "use strict";
 
+let bulb = {
+    x:200,
+    y:200, 
+    size: 100
+}; 
+
 /**
  * Creates the canvas
 */
 function setup() {
+    createCanvas(500,500); 
 
 }
 
