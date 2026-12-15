@@ -45,6 +45,18 @@ I then added a grey handle to make it look more like a lightbulb. This prototype
 For the last prototype, I made a sunset that you control with the mouse. The sun follows the mouse up and down and the sky gets darker as your mouse moves down. I stored the sun as an object and wrote getSkyBrightness(), which takes the sun as a parameter and uses map() to turn its height into a brightness between 255 and 0. That number then goes into background().
 I accidentally put background() in setup() instead of draw(). Because setup() only runs once, the sky never changes colour, and the sun left a long yellow smear across the canvas every time I moved the mouse. Then, moving background() into draw() fixed it and the sky now gets redrawn every frame. Overall, the Functions prototypes taught me a lot about how to have object parameters change inside a function and then return the value to somewhere else in the program. 
 
+## Arrays 
+
+For my first prototype, I made a rainbow out of six colours stored in an array. A for loop goes through the array and draws one stripe for each colour. At first, each stripe was placed at i * 100, which gave me a static rainbow. I wanted the program to be a bit more interactive so I played with swapping the fixed 100 for mouseX, so the stripe positions becomes i * mouseX.
+That one small change made a big difference. When the mouse is on the far left, mouseX is 0, so every stripe stacks in the same spot.. As the mouse moves right, the gaps grow and the rainbow fans out across the canvas. This prototype helped me understand how adding variables inside a for loop can affect the visual outcome. 
+
+For my second arrays prototype, I went back to my buzzing fly in a jar from my functions prototypes. The original only had one fly stored in a single object, so I wanted to see what would happen if the jar could hold many flies. I replaced the single fly with an empty array called flies. The sketch starts with one fly and every time the mouse is clicked, push() adds a new fly to the middle of the jar.
+I liked seeing how an older prototype could grow into something new. Clicking a few times turns one lonely little fly into a crowded jar. It also showed me that arrays make it easy to scale up a simple idea without rewriting the whole thing.
+For my third prototype, I made a Christmas tree that you decorate by clicking. Every click adds an ornament to an array at the mouse's x and y position. At first I was thinking of making a fixed list of ornament positions but I realized it could be more interactive if the x and y were decided by the user’s mouse prototype. 
+
+Across all three prototypes, I learned that arrays are very useful when it comes to shapes that repeat, or that increase in number from the user’s input. 
+
+
 
 
 
