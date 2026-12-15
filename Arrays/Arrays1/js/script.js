@@ -26,5 +26,4 @@ function draw() {
         fill(colours[i]); 
         rect(i* mouseX, 0,100,height); 
     }
-
 }
