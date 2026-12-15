@@ -18,6 +18,8 @@ let sun = {
 */
 function setup() {
     createCanvas(500,500); 
+
+    background(getSkyBrightness(sun)); 
 }
 
 
@@ -26,4 +28,8 @@ function setup() {
 */
 function draw() {
     sun.y = mouseY; 
+}
+
+function getSkyBrightness(s) { 
+    return map(s.y, 0, height, 255, 0); 
 }
