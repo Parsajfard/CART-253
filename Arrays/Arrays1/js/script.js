@@ -2,16 +2,18 @@
  * Rainbow!
  * Parsa Fard
  * 
- * 
+ * Draw a stripe for every colour in the array
  */
 
 "use strict";
 
+let colours = ["red", "orange", "yellow", "green", "blue", "purple"];
+
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
+ * Creates canvas 
 */
 function setup() {
-
+    createCanvas(500,500); 
 }
 
 
