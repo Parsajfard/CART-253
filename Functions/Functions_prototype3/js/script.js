@@ -28,6 +28,13 @@ function setup() {
 */
 function draw() {
     sun.y = mouseY; 
+
+    background(getSkyBrightness(sun)); 
+
+      //sun 
+    noStroke(); 
+    fill(255,200,0); 
+    circle(sun.x, sun.y, sun.size); 
 }
 
 function getSkyBrightness(s) { 
