@@ -21,6 +21,11 @@ Prototype #2: Jar full of flies
 
 <img width="653" height="707" alt="Screenshot 2026-12-15 at 4 49 25 PM" src="https://github.com/user-attachments/assets/2d887f6b-1b65-4ed1-8fb6-1b1aed1ba2d4" />
 
+Prototype #3: Christmas Tree 
+[Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays3/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Arrays/Arrays3)
+
+<img width="658" height="704" alt="Screenshot 2026-12-15 at 5 15 56 PM" src="https://github.com/user-attachments/assets/3d8eeef9-77fd-4660-9471-718e516ae2a8" />
 
 ## Prototyping-Functions 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
