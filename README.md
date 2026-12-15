@@ -6,6 +6,18 @@ Welcome to Parsa's CART 253 Directory. The purpose of this website is to organiz
 
 Here is a link ot the project I lead at Concordia University's Innovation Lab" Agripulse.ca 
 
+## Prototyping-Functions 
+
+Prototype #1: FLy in a jar 
+[Web Link](https://parsajfard.github.io/CART-253/Functions/Functions_prototype1/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Functions/Functions_prototype1)
+
+<img width="1225" height="596" alt="Screenshot 2026-12-15 at 3 02 27 PM" src="https://github.com/user-attachments/assets/3c7f5c4e-5b71-4684-978a-9c832836678f" />
+
+Prototype #2: 
+
+Prototype #3
+
 ## Prototyping-Events 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
 
