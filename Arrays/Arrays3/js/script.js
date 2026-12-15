@@ -22,6 +22,11 @@ function draw() {
     background(20,30,60); 
     noStroke(); 
 
+    //trunk 
+    fill(100,60,30); 
+    rect(225,400,50,60); 
+
+
 
 
 }
