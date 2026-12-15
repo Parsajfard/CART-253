@@ -18,7 +18,7 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * draws background, tree and ornaments
 */
 function draw() {
     background(20,30,60); 
@@ -51,6 +51,7 @@ function draw() {
 
 }
 
+//mouse pressed assigned ornament x and y to mouse x and y
 function mousePressed() {
     ornaments.push({x:mouseX,y:mouseY}); 
 }
