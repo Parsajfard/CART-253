@@ -28,5 +28,11 @@ function setup() {
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
 function draw() {
+    background(230); 
+
+    //jar
+    noFill(); 
+    rect(jar.x, jar.y, jar.w, jar.h,50); 
+
 
 }
