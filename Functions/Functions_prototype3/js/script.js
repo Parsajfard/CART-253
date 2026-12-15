@@ -1,18 +1,23 @@
 /**
- * Title of Project
- * Author Name
+ * Sunset
+ * Parsa Fard
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * The sun follows the mouse up and down, the sky gets darker. 
  */
 
 "use strict";
 
+let sun = {
+    x: 250, 
+    y:100, 
+    size: 80
+}; 
+
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
+* Creates the canvas 
 */
 function setup() {
-
+    createCanvas(500,500); 
 }
 
 
