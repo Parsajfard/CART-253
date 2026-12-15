@@ -21,7 +21,11 @@ Prototype #2: Lightbulb on/off
 
 <img width="656" height="697" alt="Screenshot 2026-12-15 at 3 31 12 PM" src="https://github.com/user-attachments/assets/35bfb173-9370-4766-b071-3574c89e99ff" />
 
-Prototype #3 
+Prototype #3: Sunset 
+[Web Link](https://parsajfard.github.io/CART-253/Functions/Functions_prototype3/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Functions/Functions_prototype3)
+
+<img width="646" height="667" alt="Screenshot 2026-12-15 at 3 50 49 PM" src="https://github.com/user-attachments/assets/0b8a1648-0f65-4e38-87a9-5d00f8aa763d" />
 
 ## Prototyping-Events 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
