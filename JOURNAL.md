@@ -32,6 +32,20 @@ For my third prototype, I made a slingshot game where you press on a ball, drag 
 
 Overall, I learned a lot about how to order event handlers, and how they interact with different conditional statements. 
 
+## Functions
+
+For my first function prototype, I wanted to make something small that still felt dynamic. I took inspiration from one of Pippin’s examples where he has a fly jitter around. I used the same format except I constrained the x and y of the fly within a jar. 
+I stored the jar and the fly as JavaScript objects, then wrote a moveFly() function that takes both as parameters and returns a new position for the fly. Each frame the fly jumps a small random distance, giving it a jagged motion. 
+
+One of the challenges I faced is that I called moveFly(f, j) instead of moveFly(fly, jar) and eventually understood that parameter names only exist inside their own function.I also keep misspelling constrain….Overall, I really liked how alive the end result felt. 
+
+For my second functions prototype, I made a light bulb that turns on when the mouse hovers over it. I stored the bulb as an object with an x, y and size, and wrote an isMouseOver() function that takes the bulb as a parameter. It measures the distance from the mouse to the bulb's center and returns true if that distance is smaller than the radius. In draw(), the result decides what the fill of the light bulb will be. 
+I then added a grey handle to make it look more like a lightbulb. This prototype taught me how to use object parameters and returns when it comes to true or false statements. 
+
+For the last prototype, I made a sunset that you control with the mouse. The sun follows the mouse up and down and the sky gets darker as your mouse moves down. I stored the sun as an object and wrote getSkyBrightness(), which takes the sun as a parameter and uses map() to turn its height into a brightness between 255 and 0. That number then goes into background().
+I accidentally put background() in setup() instead of draw(). Because setup() only runs once, the sky never changes colour, and the sun left a long yellow smear across the canvas every time I moved the mouse. Then, moving background() into draw() fixed it and the sky now gets redrawn every frame. Overall, the Functions prototypes taught me a lot about how to have object parameters change inside a function and then return the value to somewhere else in the program. 
+
+
 
 
 
