@@ -14,9 +14,14 @@ Prototype #1: FLy in a jar
 
 <img width="1225" height="596" alt="Screenshot 2026-12-15 at 3 02 27 PM" src="https://github.com/user-attachments/assets/3c7f5c4e-5b71-4684-978a-9c832836678f" />
 
-Prototype #2: 
+Prototype #2: Lightbulb on/off
 
-Prototype #3
+[Web Link](https://parsajfard.github.io/CART-253/Functions/Functions_prototype2/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Functions/Functions_prototype2)
+
+<img width="656" height="697" alt="Screenshot 2026-12-15 at 3 31 12 PM" src="https://github.com/user-attachments/assets/35bfb173-9370-4766-b071-3574c89e99ff" />
+
+Prototype #3 
 
 ## Prototyping-Events 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
