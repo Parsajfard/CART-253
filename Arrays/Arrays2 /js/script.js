@@ -16,7 +16,7 @@ let jar = {
 let flies = []; 
 
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
+ * Creates canvas
 */
 function setup() {
     createCanvas(500,500); 
@@ -25,7 +25,7 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * function draws jar, lid and fly 
 */
 function draw() {
     background(230); 
@@ -48,7 +48,7 @@ function draw() {
         pop(); 
     }
 }
-
+//creates new fly with each click
 function mousePressed() { 
     flies.push({x:jar.x + jar.w/2, y: jar.y + jar.h/2})
 }
