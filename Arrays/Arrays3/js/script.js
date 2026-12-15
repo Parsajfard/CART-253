@@ -36,6 +36,13 @@ function draw() {
     triangle(250,80,100,400,400,400); 
     pop(); 
 
+    //ornaments
+    push(); 
+    fill("red"); 
+    for (let ornament of ornaments) {
+        circle(ornament.x, ornament.y, 20); 
+    }
+    pop(); 
 }
 
 function mousePressed() {
