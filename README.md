@@ -15,6 +15,13 @@ Prototype #1: Interactive Rainbow
 
 <img width="894" height="788" alt="Screenshot 2026-12-15 at 4 47 22 PM" src="https://github.com/user-attachments/assets/57962fe5-b141-4bb8-ab45-41c7ef9c6e49" />
 
+Prototype #2: Jar full of flies
+[Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays2/)
+
+<img width="653" height="707" alt="Screenshot 2026-12-15 at 4 49 25 PM" src="https://github.com/user-attachments/assets/2d887f6b-1b65-4ed1-8fb6-1b1aed1ba2d4" />
+ays/Arrays2)
+
+
 ## Prototyping-Functions 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
 
