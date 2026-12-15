@@ -48,3 +48,7 @@ function draw() {
         pop(); 
     }
 }
+
+function mousePressed() { 
+    flies.push({x:jar.x + jar.w/2, y: jar.y + jar.h/2})
+}
