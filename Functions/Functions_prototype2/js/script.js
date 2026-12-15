@@ -23,33 +23,33 @@ let bulbHandle = {
 */
 function setup() {
     createCanvas(500,500); 
-
 }
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * Function draws elements and check if mouse is over bulb
 */
 function draw() {
     background(30); 
 
+    //checks if mouse is over
     if(isMouseOver(bulb)) {
         fill(255,220,0); //on
     } else { 
         fill(150); //off
     }
 
+    //draws bulb handle
     push(); 
     fill(80); 
     rect(bulbHandle.x, bulbHandle.y, 50,100); 
     pop(); 
 
-
+    //draws bulb
     circle(bulb.x, bulb.y, bulb.size); 
-    
 
 }
-
+//checks distance between mouse and bulb
 function isMouseOver(b) { 
     return dist(mouseX, mouseY, b.x, b.y) < b.size/2; 
 }
