@@ -23,9 +23,17 @@ function draw() {
     noStroke(); 
 
     //trunk 
+    push(); 
     fill(100,60,30); 
     rect(225,400,50,60); 
+    pop(); 
 
+    //tree
+    push(); 
+    fill(30,130,60); 
+    triangle(250,80,100,400,400,400); 
+    pop(); 
+    
 
 
 
