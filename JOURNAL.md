@@ -52,6 +52,7 @@ That one small change made a big difference. When the mouse is on the far left, 
 
 For my second arrays prototype, I went back to my buzzing fly in a jar from my functions prototypes. The original only had one fly stored in a single object, so I wanted to see what would happen if the jar could hold many flies. I replaced the single fly with an empty array called flies. The sketch starts with one fly and every time the mouse is clicked, push() adds a new fly to the middle of the jar.
 I liked seeing how an older prototype could grow into something new. Clicking a few times turns one lonely little fly into a crowded jar. It also showed me that arrays make it easy to scale up a simple idea without rewriting the whole thing.
+
 For my third prototype, I made a Christmas tree that you decorate by clicking. Every click adds an ornament to an array at the mouse's x and y position. At first I was thinking of making a fixed list of ornament positions but I realized it could be more interactive if the x and y were decided by the user’s mouse prototype. 
 
 Across all three prototypes, I learned that arrays are very useful when it comes to shapes that repeat, or that increase in number from the user’s input. 
