@@ -35,8 +35,9 @@ function draw() {
     fill(30,130,60); 
     triangle(250,80,100,400,400,400); 
     pop(); 
-    
 
+}
 
-
+function mousePressed() {
+    ornaments.push({x:mouseX,y:mouseY}); 
 }
