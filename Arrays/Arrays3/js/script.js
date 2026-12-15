@@ -1,18 +1,17 @@
 /**
- * Title of Project
- * Author Name
+ * Christmas Tree!!
+ * Parsa Fard
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * A christmas tree decorated with an array of ornaments. 
  */
 
 "use strict";
 
 /**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
+Creates canvas
 */
 function setup() {
-
+    createCanvas(500,500); 
 }
 
 
@@ -20,5 +19,9 @@ function setup() {
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
 function draw() {
+    background(20,30,60); 
+    noStroke(); 
+
+
 
 }
