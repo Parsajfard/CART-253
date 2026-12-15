@@ -6,7 +6,24 @@ Welcome to Parsa's CART 253 Directory. The purpose of this website is to organiz
 
 Here is a link ot the project I lead at Concordia University's Innovation Lab" Agripulse.ca 
 
+## Prototyping-Arrays 
+[Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
+
+Prototype #1: Interactive Rainbow
+[Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays1/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Arrays/Arrays1)
+
+<img width="894" height="788" alt="Screenshot 2026-12-15 at 4 47 22 PM" src="https://github.com/user-attachments/assets/57962fe5-b141-4bb8-ab45-41c7ef9c6e49" />
+
+Prototype #2: Jar full of flies
+[Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays2/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Arrays/Arrays2)
+
+<img width="653" height="707" alt="Screenshot 2026-12-15 at 4 49 25 PM" src="https://github.com/user-attachments/assets/2d887f6b-1b65-4ed1-8fb6-1b1aed1ba2d4" />
+
+
 ## Prototyping-Functions 
+[Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
 
 Prototype #1: FLy in a jar 
 [Web Link](https://parsajfard.github.io/CART-253/Functions/Functions_prototype1/)
