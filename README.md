@@ -9,7 +9,10 @@ Here is a link ot the project I lead at Concordia University's Innovation Lab" A
 ## Prototyping-Arrays 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
 
-Prototype #1
+Prototype #1: Interactive Rainbow
+[Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays1/)
+[Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Arrays/Arrays1)
+
 
 ## Prototyping-Functions 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
