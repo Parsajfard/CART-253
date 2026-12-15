@@ -13,6 +13,7 @@ Prototype #1: Interactive Rainbow
 [Web Link](https://parsajfard.github.io/CART-253/Arrays/Arrays1/)
 [Repo Link](https://github.com/Parsajfard/CART-253/tree/main/Arrays/Arrays1)
 
+<img width="894" height="788" alt="Screenshot 2026-12-15 at 4 47 22 PM" src="https://github.com/user-attachments/assets/57962fe5-b141-4bb8-ab45-41c7ef9c6e49" />
 
 ## Prototyping-Functions 
 [Journal Link](https://parsajfard.github.io/CART-253/JOURNAL.md)
