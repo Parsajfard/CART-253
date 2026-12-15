@@ -1,5 +1,5 @@
 /**
- * Rainbow!
+ * Interactive Rainbow!
  * Parsa Fard
  * 
  * Draw a stripe for every colour in the array
@@ -18,8 +18,13 @@ function setup() {
 
 
 /**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
+ * Draw one stripe for each colour in the array
 */
 function draw() {
+    noStroke(); 
+    for (let i = 0; i < colours.length; i ++) {
+        fill(colours[i]); 
+        rect(i* mouseX, 0,100,height); 
+    }
 
 }
