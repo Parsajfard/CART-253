@@ -1,18 +1,26 @@
 /**
- * Title of Project
- * Author Name
+ * Jar full of flies
+ * Parsa 
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * buzzing fly prototype. every click adds a new fly. 
  */
 
 "use strict";
+
+let jar = {
+    x: 150, 
+    y:120, 
+    w:200, 
+    h:260
+}; 
+let flies = []; 
 
 /**
  * OH LOOK I DIDN'T DESCRIBE SETUP!!
 */
 function setup() {
-
+    createCanvas(500,500); 
+    flies.push({x:250,y:250}); 
 }
 
 
