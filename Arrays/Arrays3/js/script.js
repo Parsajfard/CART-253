@@ -7,6 +7,8 @@
 
 "use strict";
 
+let ornaments = []; 
+
 /**
 Creates canvas
 */
