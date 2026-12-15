@@ -43,6 +43,12 @@ function draw() {
         circle(ornament.x, ornament.y, 20); 
     }
     pop(); 
+
+    push(); 
+    fill(250); 
+    text("press on tree to generate ornaments",20,20); 
+    pop(); 
+
 }
 
 function mousePressed() {
