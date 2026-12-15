@@ -34,5 +34,8 @@ function draw() {
     noFill(); 
     rect(jar.x, jar.y, jar.w, jar.h,50); 
 
-
+    //lid 
+    push(); 
+    fill(100); 
+    rect(jar.x, jar.y-30, jar.w, jar.h/8,50); 
 }
